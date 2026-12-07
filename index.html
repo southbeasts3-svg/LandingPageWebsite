@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEBULA by South Beasts</title>
+<meta name="claude:search" content="Landing page for NEBULA, a five-day events festival by South Beasts: a DJ party, esports tournaments, a girls’ day, a padel open day and a domino tournament. Dark purple and ivory sports-entertainment look with starfield and scroll animations. Similar to an event or festival promo site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800;1,900&family=Cairo:wght@400;600;800&display=swap">
+<style>
+:root{--ivory:#F4EFE8;--purple:#8A00FF;--deep:#4B0082;--neon:#B700FF;--char:#0B0B0F;--graph:#1F1F24;--gray:#6B6B72;
+--bg:var(--char);--fg:var(--ivory);--muted:#A9A9B2;--line:rgba(138,0,255,.35);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth;height:auto}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Cairo',system-ui,sans-serif;line-height:1.8;overflow-x:hidden}
+.d{font-family:'Exo 2','Cairo',sans-serif;font-style:italic;font-weight:900;direction:ltr;letter-spacing:.02em;line-height:1}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--deep),var(--neon));z-index:50}
+.galaxy{position:fixed;inset:-10%;z-index:-1;background:radial-gradient(40vmax 30vmax at 15% 20%,rgba(138,0,255,.38),transparent 70%),radial-gradient(45vmax 35vmax at 85% 60%,rgba(183,0,255,.28),transparent 70%),radial-gradient(35vmax 30vmax at 40% 95%,rgba(75,0,130,.55),transparent 70%),var(--char);animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.15) rotate(3deg)}}
+@keyframes float{to{transform:translateY(34px)}}
+nav{position:fixed;top:0;inset-inline:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 5vw 14px;background:linear-gradient(var(--char),transparent)}
+nav .d{font-size:1.1rem}nav b{color:var(--purple)}
+.btn{display:inline-block;background:var(--purple);color:#fff;padding:12px 26px;border-radius:6px;text-decoration:none;font-weight:800;transform:skewX(-10deg);transition:background .2s,box-shadow .2s}
+.btn span{display:inline-block;transform:skewX(10deg)}
+.btn:hover{background:var(--neon);box-shadow:0 0 30px rgba(183,0,255,.6)}
+.btn.o{background:transparent;border:2px solid var(--purple)}
+.hero{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:110px 5vw 60px;overflow:hidden}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.glow{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(138,0,255,.5),rgba(75,0,130,.25) 55%,transparent);top:50%;left:50%;translate:-50% -50%;filter:blur(30px)}
+.rings{position:absolute;top:50%;left:50%;width:min(95vw,900px);translate:-50% -50%;opacity:.5}
+.rings circle{fill:none;stroke:var(--purple);stroke-width:1}
+.hero-in{position:relative;z-index:2}
+.hero h1{margin:0;font-size:clamp(3.4rem,17vw,12rem);background:linear-gradient(100deg,var(--ivory) 20%,var(--purple) 75%,var(--neon));-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .1em;animation:in 1.2s cubic-bezier(.2,.8,.2,1) both}
+.tag{font-size:clamp(1rem,3vw,1.6rem);margin:18px 0 6px;color:var(--ivory);animation:in 1.2s .25s both}
+.meta{color:var(--muted);margin:0 0 30px;animation:in 1.2s .45s both}
+.cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;animation:in 1.2s .65s both}
+@keyframes in{from{opacity:0;transform:translateY(40px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.strip{border-block:1px solid var(--line);background:var(--graph);overflow:hidden;direction:ltr}
+.strip div{display:flex;gap:48px;white-space:nowrap;padding:16px 0;width:max-content;animation:mq 28s linear infinite;font-size:1.5rem;color:var(--ivory)}
+.strip i{color:var(--purple);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.days{position:relative}
+.day{position:sticky;top:0;min-height:100vh;display:grid;align-items:center;padding:90px 6vw 40px;background:radial-gradient(50vmax 40vmax at 10% 90%,rgba(138,0,255,.3),transparent 70%),radial-gradient(40vmax 30vmax at 90% 10%,rgba(75,0,130,.55),transparent 70%),var(--bg);border-top:1px solid var(--line);overflow:hidden}
+.day::before{content:"";position:absolute;width:24vmax;height:24vmax;border-radius:50%;inset-inline-end:-6vmax;top:8%;background:radial-gradient(circle at 30% 30%,var(--neon),var(--deep) 55%,#12001f);box-shadow:0 0 90px rgba(183,0,255,.5),inset -24px -24px 60px rgba(0,0,0,.65);opacity:.4;animation:float 9s ease-in-out infinite alternate}
+.day:nth-child(even)::before{inset-inline-end:auto;inset-inline-start:-8vmax;top:auto;bottom:6%;width:18vmax;height:18vmax;background:radial-gradient(circle at 35% 30%,var(--ivory),var(--purple) 50%,#12001f)}
+.day:nth-child(even){background:radial-gradient(50vmax 40vmax at 90% 80%,rgba(183,0,255,.3),transparent 70%),radial-gradient(40vmax 30vmax at 5% 10%,rgba(138,0,255,.35),transparent 70%),#10001a}
+.day::after{content:"";position:absolute;inset-inline-start:-10%;top:0;bottom:0;width:30%;background:linear-gradient(100deg,transparent,rgba(138,0,255,.12),transparent);transform:skewX(-18deg)}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1.1fr;gap:4vw;align-items:center;width:100%}
+.num{font-size:clamp(9rem,32vw,24rem);text-align:center;-webkit-text-stroke:2px var(--purple);color:transparent;background:linear-gradient(to top,var(--purple) calc(var(--p,0)*100%),transparent calc(var(--p,0)*100%));-webkit-background-clip:text;background-clip:text;transform:translateY(calc((1 - var(--p,0))*40px));filter:drop-shadow(0 0 calc(var(--p,0)*30px) rgba(183,0,255,.55))}
+.day h2{margin:0 0 12px;font-size:clamp(1.8rem,5vw,3.2rem)}
+.day h2 small{display:block;font-size:.4em;color:var(--neon);letter-spacing:.2em;margin-bottom:8px}
+.day p{margin:0 0 16px;font-size:1.1rem;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0 0 16px}
+.chips li{border:1px solid var(--purple);padding:6px 16px;border-radius:4px;transform:skewX(-10deg);background:rgba(138,0,255,.12)}
+.chips li span{display:inline-block;transform:skewX(10deg);direction:ltr}
+.prize{font-size:clamp(2.6rem,8vw,4.6rem);background:linear-gradient(90deg,var(--ivory),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;display:block}
+.soon{color:var(--muted);font-size:.95rem}
+.rv{opacity:0;transform:translateX(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.l{transform:translateX(-40px)}
+.rv.on{opacity:1;transform:none}
+.sec{position:relative;padding:110px 6vw;text-align:center;background:rgba(11,11,15,.4);border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(2rem,7vw,4.5rem);margin:0 0 30px}
+.ticket{max-width:760px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;text-align:start;border:1px solid var(--purple);border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--graph),#1a0030);box-shadow:0 0 80px rgba(138,0,255,.25)}
+.ticket .price{display:grid;place-items:center;padding:34px 20px;background:linear-gradient(160deg,var(--deep),var(--purple));border-inline-end:2px dashed rgba(244,239,232,.5)}
+.ticket .price b{font-size:clamp(3.4rem,10vw,5.5rem);display:block;text-align:center}
+.ticket .price span{display:block;text-align:center;font-weight:800;letter-spacing:.2em}
+.ticket ul{margin:0;padding:30px 28px;list-style:none}
+.ticket li{padding:8px 0}
+.ticket li::before{content:"✔";color:var(--neon);margin-inline-end:10px}
+.bus{max-width:760px;margin:26px auto 0;color:var(--muted)}
+.spons{font-size:clamp(2.4rem,9vw,6rem);color:var(--ivory)}
+.spons b{color:var(--purple)}
+.cts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:900px;margin:30px auto}
+.cts a{border:1px solid var(--line);padding:14px;border-radius:8px;text-decoration:none;direction:ltr;background:var(--graph);transition:border-color .2s,transform .2s}
+.cts a:hover{border-color:var(--neon);transform:translateY(-4px)}
+.links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+footer{text-align:center;padding:40px 5vw;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:760px){.wrap,.ticket{grid-template-columns:1fr}.num{font-size:34vw}.ticket .price{border-inline-end:0;border-bottom:2px dashed rgba(244,239,232,.5)}.day{padding-top:80px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div><div class="galaxy"></div>
+<nav><span class="d">SOUTH <b>BEASTS</b></span><a class="btn" href="#book"><span>احجز تذكرتك</span></a></nav>
+
+<header class="hero">
+<canvas id="stars"></canvas><div class="glow" id="glow"></div>
+<svg class="rings" id="rings" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="140" stroke-dasharray="4 10"/><circle cx="200" cy="200" r="90"/></svg>
+<div class="hero-in" id="heroin">
+<p class="tag d">WELCOME TO</p>
+<h1 class="d">NEBULA</h1>
+<p class="tag d">5 DAYS · 5 EXPERIENCES · ONE UNIVERSE</p>
+<p class="meta">مزيكا، Gaming، منافسة، تحديات وGood Vibes · يبدأ الخميس 10 ديسمبر 2026 · New Life / الواسطي</p>
+<div class="cta"><a class="btn" href="#book"><span>احجز تذكرتك دلوقتي</span></a><a class="btn o" href="#days"><span>شوف الـ 5 أيام</span></a></div>
+</div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="d"><span>MUSIC</span><i>✦</i><span>ESPORTS</span><i>✦</i><span>GIRLS’ DAY</span><i>✦</i><span>PADEL</span><i>✦</i><span>DOMINO</span><i>✦</i><span>MUSIC</span><i>✦</i><span>ESPORTS</span><i>✦</i><span>GIRLS’ DAY</span><i>✦</i><span>PADEL</span><i>✦</i><span>DOMINO</span><i>✦</i></div></div>
+
+<main class="days" id="days">
+<section class="day"><div class="wrap"><div class="num d">1</div><div class="rv"><h2 class="d"><small>DAY 1</small>THE PARTY</h2><p>هنبدأ NEBULA بحفلة مليانة Music &amp; Entertainment مع <b>DJ BATOOT</b>، وأجواء مختلفة، ألعاب جماعية زي سكرو، Group Photos، وأنشطة ومفاجآت كتير! 🔥</p><p class="soon">الخميس 10 ديسمبر 2026</p></div></div></section>
+
+<section class="day"><div class="wrap"><div class="num d">2</div><div class="rv"><h2 class="d"><small>DAY 2</small>ESPORTS TOURNAMENTS</h2><p>يوم لعشاق الـ Esports والمنافسة. شارك في البطولات ونافس على جوائز نقدية تصل إلى:</p><b class="prize d" data-count="5000" data-suf=" EGP">5,000 EGP</b><ul class="chips"><li><span>VALORANT</span></li><li><span>PUBG</span></li><li><span>LEAGUE OF LEGENDS</span></li><li><span>RAINBOW SIX SIEGE</span></li></ul></div></div></section>
+
+<section class="day"><div class="wrap"><div class="num d">3</div><div class="rv"><h2 class="d"><small>DAY 3</small>GIRLS’ SPECIAL DAY</h2><p>يوم مخصص للبنات، فيه تجارب وأنشطة مختلفة ومفاجآت 💄🛍️</p><ul class="chips"><li><span>Gaming &amp; Challenges</span></li><li><span>Makeup &amp; Accessories Brands</span></li><li><span>Shopping Bazaar</span></li></ul></div></div></section>
+
+<section class="day"><div class="wrap"><div class="num d">4</div><div class="rv"><h2 class="d"><small>DAY 4</small>PADEL OPEN DAY</h2><p>فرصتك تلعب Padel أو تجرب اللعبة لأول مرة، وتشارك في يوم رياضي مليان تحدي وتجارب جديدة! 🎾</p></div></div></section>
+
+<section class="day"><div class="wrap"><div class="num d">5</div><div class="rv"><h2 class="d"><small>DAY 5</small>DOMINO TOURNAMENT</h2><p>يوم مخصص لعشاق الدومينو! شارك في البطولة، نافس لاعبين تانيين، وأثبت مهاراتك للفوز بالجوائز! 🏆</p><p class="soon">مواعيد الأيام والفعاليات سيتم الإعلان عنها قريبًا.</p></div></div></section>
+</main>
+
+<section class="sec" id="book">
+<h2 class="d">TICKET</h2>
+<div class="ticket rv l">
+<div class="price"><div><b class="d" data-count="250">250</b><span class="d">EGP</span></div></div>
+<ul><li>دخول حفلة NEBULA (Day 1)</li><li>اختيار إيفنت واحد إضافي مجانًا من باقي فعاليات NEBULA</li><li>تذكرتك بتدخلك الحفلة، وفوقها إيفنت من اختيارك 💜</li></ul>
+</div>
+<p class="bus rv">🚌 متوفر أتوبيسات لتوصيل الحضور إلى القاعة، علشان توصلوا وتستمتعوا بالإيفنت بسهولة.</p>
+</section>
+
+<section class="sec">
+<p class="d" style="color:var(--neon);font-size:1rem">OUR SPONSORS</p>
+<div class="spons d rv">RED <b>BULL</b></div>
+<p class="rv">وبراندات تانية كتير ومفاجآت لسه جاية!</p>
+</section>
+
+<section class="sec" id="join" style="background:radial-gradient(ellipse at 50% 100%,rgba(138,0,255,.35),var(--char) 65%)">
+<h2 class="d">BOOK NOW</h2>
+<p>للحجز والاستفسار على واتساب:</p>
+<div class="cts">
+<a href="https://wa.me/201070012663">📞 01070012663</a>
+<a href="https://wa.me/201203638322">📞 +20 12 03638322</a>
+<a href="https://wa.me/201039588463">📞 +20 10 39588463</a>
+<a href="https://wa.me/201030107236">📞 +20 1030107236</a>
+</div>
+<div class="links">
+<a class="btn" href="https://forms.gle/qG1sMKzgrAujBKDw8"><span>سجّل دلوقتي</span></a>
+<a class="btn o" href="https://chat.whatsapp.com/CcvI7uZA7ZXKBO9jQq6rFl?s=cl&amp;p=a&amp;iam=2"><span>كوميونتي واتساب</span></a>
+<a class="btn o" href="https://www.instagram.com/southbeasts3?cnvx=MTNmZXF4OWpkeWk3cA=="><span>إنستجرام</span></a>
+</div>
+</section>
+
+<footer><div class="d" style="font-size:1.3rem;color:var(--ivory)">SOUTH <span style="color:var(--purple)">BEASTS</span></div><p>Events · Sports · Entertainment<br>NEBULA – 5 DAYS, 5 EXPERIENCES, ONE UNIVERSE! 💜</p></footer>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var c=document.getElementById('stars'),x=c.getContext('2d'),S=[],W,H;
+function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;S=[];for(var i=0;i<240;i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,z:Math.random()*.8+.2,t:Math.random()*6})}
+size();addEventListener('resize',size);
+var sy=0;
+var SP=[],SH=[];for(var i=0;i<1100;i++){var r0=Math.pow(Math.random(),1.4);SP.push({r:r0,a:(i%3)*2.094+r0*5+(Math.random()-.5)*(.5-r0*.3),s:Math.random()*1.6+.4,h:Math.random()})}
+function draw(t){x.clearRect(0,0,W,H);S.forEach(function(s){var y=(s.y-sy*s.z*.4+H*3)%H;x.globalAlpha=reduce?.7:.4+.6*Math.abs(Math.sin(t/1200+s.t));x.fillStyle=s.z>.7?'#B700FF':'#F4EFE8';x.beginPath();x.arc(s.x,y,s.r,0,6.3);x.fill()});
+var R=Math.min(W,H*1.6)*.55,rot=t/25000+sy/1200,cx=W/2,cy=H/2-sy*.1;
+SP.forEach(function(p){var a=p.a+rot,rr=p.r*R;x.globalAlpha=.25+.6*(1-p.r);x.fillStyle=p.r<.18?'#F4EFE8':(p.h>.5?'#B700FF':'#8A00FF');x.fillRect(cx+Math.cos(a)*rr,cy+Math.sin(a)*rr*.38,p.s,p.s)});
+var g=x.createRadialGradient(cx,cy,0,cx,cy,R*.3);g.addColorStop(0,'rgba(244,239,232,.5)');g.addColorStop(.3,'rgba(183,0,255,.28)');g.addColorStop(1,'rgba(0,0,0,0)');x.globalAlpha=1;x.fillStyle=g;x.fillRect(0,0,W,H);
+if(!reduce){if(Math.random()<.008&&SH.length<3)SH.push({x:Math.random()*W,y:Math.random()*H*.5,l:0});SH=SH.filter(function(s){s.l++;var px=s.x+s.l*14,py=s.y+s.l*7,g2=x.createLinearGradient(px-90,py-45,px,py);g2.addColorStop(0,'rgba(244,239,232,0)');g2.addColorStop(1,'#F4EFE8');x.strokeStyle=g2;x.globalAlpha=1-s.l/40;x.lineWidth=2;x.beginPath();x.moveTo(px-90,py-45);x.lineTo(px,py);x.stroke();return s.l<40})}
+if(!reduce)requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+var bar=document.getElementById('bar'),rings=document.getElementById('rings'),glow=document.getElementById('glow'),hi=document.getElementById('heroin');
+var nums=[].slice.call(document.querySelectorAll('.num'));
+function onScroll(){
+sy=scrollY;var m=document.documentElement.scrollHeight-innerHeight;
+bar.style.transform='scaleX('+(m>0?sy/m:0)+')';
+if(sy<innerHeight*1.2){rings.style.transform='rotate('+(sy*.12)+'deg) scale('+(1+sy/1500)+')';glow.style.transform='scale('+(1+sy/1200)+')';hi.style.transform='translateY('+(sy*.25)+'px)';hi.style.opacity=Math.max(0,1-sy/(innerHeight*.9))}
+nums.forEach(function(n){var r=n.parentNode.parentNode.getBoundingClientRect(),p=1-(r.top/innerHeight);n.style.setProperty('--p',Math.min(1,Math.max(0,p*1.4)).toFixed(3))})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+function count(el){var to=+el.dataset.count,suf=el.dataset.suf||'',st=null;if(reduce){return}
+(function f(t){st=st||t;var k=Math.min(1,(t-st)/1400),e=1-Math.pow(1-k,3);el.textContent=Math.round(to*e).toLocaleString('en-US')+suf;if(k<1)requestAnimationFrame(f)})(performance.now())}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');var cs=e.target.querySelectorAll('[data-count]');cs.forEach(count);if(e.target.dataset.count)count(e.target);io.unobserve(e.target)}})},{threshold:.35});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
